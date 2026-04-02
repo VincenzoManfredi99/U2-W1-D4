@@ -1,0 +1,46 @@
+#rettangolo {
+    border: 2px solid black;
+    padding: 20px;
+    width: 60%;
+    margin: 20px auto;
+}
+
+.change {
+    position: relative;
+    margin-left: 10px;
+}
+
+.dynamic {
+    position: absolute;
+    color: blue;
+    opacity: 0;
+    white-space: nowrap;
+    animation: dropAndFade 9s infinite;
+}
+
+.dynamic:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.dynamic:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes dropAndFade {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    5%, 30% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    35% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+}
